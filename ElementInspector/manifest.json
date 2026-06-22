@@ -1,0 +1,7 @@
+{
+  "name": "ElementInspector",
+  "description": "Інспектор елементів з FAB-кнопкою",
+  "authors": [{ "name": "wears22080" }],
+  "main": "index.js",
+  "version": "1.0.0"
+}
